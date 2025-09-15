@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2025中国国际消费电子博览会 - 招商邀请函</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A66C2',
+                        secondary: '#FF5722',
+                        dark: '#1A1A2E',
+                        light: '#F5F7FA'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            }
+            .text-gradient {
+                background-clip: text;
+                -webkit-background-clip: text;
+                color: transparent;
+                background-image: linear-gradient(135deg, #0A66C2, #34D399);
+            }
+            .bg-glass {
+                background: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+            .hover-lift {
+                @apply hover:-translate-y-1 transition-all duration-300;
+            }
+            .exhibitor-card {
+                @apply bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300;
+            }
+            .swiper-pagination-bullet {
+                @apply w-3 h-3 rounded-full bg-white/60 opacity-100;
+            }
+            .swiper-pagination-bullet-active {
+                @apply bg-secondary;
+            }
+            .slide-in {
+                animation: slideIn 0.5s ease forwards;
+            }
+            @keyframes slideIn {
+                from {
+                    transform: translateY(20px);
+                    opacity: 0;
+                }
+                to {
+                    transform: translateY(0);
+                    opacity: 1;
+                }
+            }
+        }
+    </style>
+</head>
+<body class="bg-white font-sans text-dark">
+    <!-- 导航栏 -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-white font-bold text-xl flex items-center">
+                <i class="fa fa-microchip mr-2"></i>
+                <span>CECEF 2025</span>
+            </div>
+            
+            <!-- 移动端菜单按钮 -->
+            <button id="mobile-menu-btn" class="md:hidden text-white text-xl focus:outline-none">
+                <i class="fa fa-bars"></i>
+            </button>
+            
+            <!-- 桌面端菜单 -->
+            <div id="desktop-menu" class="hidden md:flex space-x-6 text-white">
+                <a href="#about" class="hover:text-secondary transition-colors">展会概况</a>
+                <a href="#exhibition" class="hover:text-secondary transition-colors">展区规划</a>
+                <a href="#advantages" class="hover:text-secondary transition-colors">参展价值</a>
+                <a href="#policy" class="hover:text-secondary transition-colors">政策支持</a>
+                <a href="#activities" class="hover:text-secondary transition-colors">同期活动</a>
+                <a href="#contact" class="hover:text-secondary transition-colors">联系我们</a>
+            </div>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark/95 backdrop-blur-md">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4 text-white">
+                <a href="#about" class="py-2 hover:text-secondary transition-colors">展会概况</a>
+                <a href="#exhibition" class="py-2 hover:text-secondary transition-colors">展区规划</a>
+                <a href="#advantages" class="py-2 hover:text-secondary transition-colors">参展价值</a>
+                <a href="#policy" class="py-2 hover:text-secondary transition-colors">政策支持</a>
+                <a href="#activities" class="py-2 hover:text-secondary transition-colors">同期活动</a>
+                <a href="#contact" class="py-2 hover:text-secondary transition-colors">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主视觉区/封面页 -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://picsum.photos/id/180/1920/1080" alt="现代化电子消费产品展览背景，展示各类高科技电子设备" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-dark/70 to-dark/90"></div>
+            
+            <!-- 动态光效元素 -->
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/20 rounded-full filter blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-1/3 right-1/3 w-80 h-80 bg-secondary/20 rounded-full filter blur-3xl animate-pulse" style="animation-delay: 1s"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 z-10 text-center">
+            <!-- 主标题 -->
+            <h1 class="text-[clamp(2rem,6vw,4.5rem)] font-bold mb-6 leading-tight text-shadow">
+                <span class="text-gradient block">智联万物</span>
+                <span class="text-white block">· AI赋未来</span>
+            </h1>
+            
+            <!-- 副标题/展会信息 -->
+            <p class="text-[clamp(1rem,2.5vw,1.5rem)] text-white/90 mb-12 max-w-3xl mx-auto">
+                2025中国国际消费电子博览会 | 青岛国际会展中心(红岛馆) · 2025.9.19-21
+            </p>
+            
+            <!-- 动态数据悬浮层 -->
+            <div class="data-wall bg-glass border border-white/20 rounded-xl p-6 mb-12 max-w-3xl mx-auto transform hover:scale-105 transition-all duration-500">
+                <div class="flex flex-wrap justify-center gap-x-8 gap-y-4 text-white">
+                    <div class="flex items-center">
+                        <span class="text-3xl md:text-4xl font-bold text-secondary mr-2">1000+</span>
+                        <span>全球展商</span>
+                    </div>
+                    <div class="hidden md:block w-px h-8 bg-white/20 mx-2"></div>
+                    <div class="flex items-center">
+                        <span class="text-3xl md:text-4xl font-bold text-secondary mr-2">35万+</span>
+                        <span>专业观众</span>
+                    </div>
+                    <div class="hidden md:block w-px h-8 bg-white/20 mx-2"></div>
+                    <div class="flex items-center">
+                        <span class="text-3xl md:text-4xl font-bold text-secondary mr-2">¥220亿+</span>
+                        <span>往届成交额</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 行动按钮 -->
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover-lift">
+                    立即预订展位
+                </a>
+                <a href="#about" class="bg-white/10 hover:bg-white/20 text-white font-medium py-3 px-8 rounded-full transition-all duration-300 border border-white/30 hover-lift">
+                    了解展会详情 <i class="fa fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- AR交互提示 -->
+        <div class="ar-tip absolute bottom-16 left-1/2 transform -translate-x-1/2 bg-white/10 border border-white/20 rounded-lg p-4 flex items-center gap-3 text-white max-w-xs">
+            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                <i class="fa fa-qrcode text-xl"></i>
+            </div>
+            <div class="text-left text-sm">
+                <div class="font-medium">扫码开启3D展馆漫游</div>
+                <div class="text-white/70 text-xs">提前体验展会布局</div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <a href="#advantages" class="flex flex-col items-center">
+                <span class="mb-2 text-sm">了解更多</span>
+                <i class="fa fa-chevron-down"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- 参展价值 (调整到前面) -->
+    <section id="advantages" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">参展价值</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">为什么选择参加2025中国国际消费电子博览会？</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 优势1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover-lift reveal-element" style="animation-delay: 0.1s">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-eye text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">全球品牌曝光</h3>
+                    <p class="text-gray-600">
+                        获得全球媒体聚焦报道，接触数万专业买家和行业决策者，提升品牌国际影响力和市场份额。
+                    </p>
+                </div>
+
+                <!-- 优势2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover-lift reveal-element" style="animation-delay: 0.2s">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-handshake-o text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">精准商贸对接</h3>
+                    <p class="text-gray-600">
+                        参与定制化商务配对活动，与优质供应商、采购商和合作伙伴建立直接联系，拓展商业网络。
+                    </p>
+                </div>
+
+                <!-- 优势3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover-lift reveal-element" style="animation-delay: 0.3s">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-lightbulb-o text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">前沿趋势洞察</h3>
+                    <p class="text-gray-600">
+                        抢先了解行业最新技术趋势和市场动态，参与高端论坛与专业研讨，把握产业发展方向。
+                    </p>
+                </div>
+
+                <!-- 优势4 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover-lift reveal-element" style="animation-delay: 0.4s">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-microphone text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">新品发布平台</h3>
+                    <p class="text-gray-600">
+                        借助展会平台举办新品发布会，吸引全球目光，快速提升产品知名度和市场接受度。
+                    </p>
+                </div>
+
+                <!-- 优势5 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover-lift reveal-element" style="animation-delay: 0.5s">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-users text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">行业人脉积累</h3>
+                    <p class="text-gray-600">
+                        与行业领袖、专家学者和企业高管面对面交流，建立长期合作关系，开拓商业机遇。
+                    </p>
+                </div>
+
+                <!-- 优势6 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover-lift reveal-element" style="animation-delay: 0.6s">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-line-chart text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">市场数据获取</h3>
+                    <p class="text-gray-600">
+                        获取最新行业报告和市场分析数据，洞察消费趋势和用户需求，助力产品研发与市场策略。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 政策支持 (调整到前面) -->
+    <section id="policy" class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">政策支持</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-300 max-w-3xl mx-auto">山东省及青岛市为参展企业提供多项扶持政策，助力企业发展壮大</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 政策1 -->
+                <div class="bg-white/5 p-8 rounded-xl border border-white/10 hover:border-secondary/50 transition-all duration-300 reveal-element" style="animation-delay: 0.1s">
+                    <div class="w-14 h-14 bg-secondary/20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-money text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">参展补贴支持</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>符合条件的企业可享受展位费50%-80%的补贴</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>中小企业最高可获得5万元的参展补贴</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>新产品发布企业额外享受30%的宣传费用补贴</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>境外企业可申请国际展区专项补贴</span>
+                        </li>
+                    </ul>
+                    <button class="policy-detail-btn mt-6 text-secondary font-medium hover:text-secondary/80 transition-colors flex items-center">
+                        查看详细政策 <i class="fa fa-angle-right ml-2"></i>
+                    </button>
+                </div>
+
+                <!-- 政策2 -->
+                <div class="bg-white/5 p-8 rounded-xl border border-white/10 hover:border-secondary/50 transition-all duration-300 reveal-element" style="animation-delay: 0.2s">
+                    <div class="w-14 h-14 bg-secondary/20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-percent text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">税收优惠政策</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>参展企业签订的订单享受出口退税快速通道</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>高新技术企业参展可享受15%企业所得税优惠</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>展会期间交易的创新产品可申请税收减免</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>小型微利企业可享受更多税收减免政策</span>
+                        </li>
+                    </ul>
+                    <button class="policy-detail-btn mt-6 text-secondary font-medium hover:text-secondary/80 transition-colors flex items-center">
+                        查看详细政策 <i class="fa fa-angle-right ml-2"></i>
+                    </button>
+                </div>
+
+                <!-- 政策3 -->
+                <div class="bg-white/5 p-8 rounded-xl border border-white/10 hover:border-secondary/50 transition-all duration-300 reveal-element" style="animation-delay: 0.3s">
+                    <div class="w-14 h-14 bg-secondary/20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa fa-bullhorn text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">市场推广扶持</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>优秀参展企业纳入政府重点推广目录</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>免费参与展会官方媒体宣传矩阵推广</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>优先推荐参与政府组织的海外推广活动</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-green-400 mt-1 mr-2"></i>
+                            <span>提供专业的市场分析报告和行业数据</span>
+                        </li>
+                    </ul>
+                    <button class="policy-detail-btn mt-6 text-secondary font-medium hover:text-secondary/80 transition-colors flex items-center">
+                        查看详细政策 <i class="fa fa-angle-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 政策支持数据 -->
+            <div class="mt-12 bg-white/5 p-6 rounded-xl border border-white/10 reveal-element" style="animation-delay: 0.4s">
+                <h3 class="text-xl font-bold mb-4">政策支持成效</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-secondary mb-1">95%</div>
+                        <div class="text-sm text-gray-300">企业满意度</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-secondary mb-1">¥1.2亿</div>
+                        <div class="text-sm text-gray-300">年度补贴总额</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-secondary mb-1">2,800+</div>
+                        <div class="text-sm text-gray-300">受益企业</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-secondary mb-1">85%</div>
+                        <div class="text-sm text-gray-300">续展率提升</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 展会概况 -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">展会概况</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">2025中国国际消费电子博览会是亚太地区规模最大、影响力最广的消费电子行业盛会</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 reveal-element" style="animation-delay: 0.1s">
+                    <h3 class="text-2xl font-bold mb-4">关于CECEF</h3>
+                    <p class="text-gray-600 mb-4">
+                        2025中国国际消费电子博览会是目前山东省唯一的国家级、专业型展会，由山东省人民政府主办，中国机电产品进出口商会、中国电子学会、中国通信企业协会和青岛市人民政府承办，迄今已成功举办了21届。
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        2025年展会将聚焦全球消费电子前沿趋势，搭建国际交流与产业赋能的对话平台，呈现面向未来的数智生活新体验。特别是以大模型为代表的生成式AI如何与智能硬件产品完美融合，成为开辟行业发展新空间的关键看点。
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-light p-4 rounded-lg shadow-sm">
+                            <div class="text-primary text-3xl font-bold mb-1">21届</div>
+                            <div class="text-gray-500 text-sm">成功举办历史</div>
+                        </div>
+                        <div class="bg-light p-4 rounded-lg shadow-sm">
+                            <div class="text-primary text-3xl font-bold mb-1">6万+</div>
+                            <div class="text-gray-500 text-sm">展览面积(㎡)</div>
+                        </div>
+                        <div class="bg-light p-4 rounded-lg shadow-sm">
+                            <div class="text-primary text-3xl font-bold mb-1">300+</div>
+                            <div class="text-gray-500 text-sm">知名参展品牌</div>
+                        </div>
+                        <div class="bg-light p-4 rounded-lg shadow-sm">
+                            <div class="text-primary text-3xl font-bold mb-1">17+</div>
+                            <div class="text-gray-500 text-sm">参展国家和地区</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 relative reveal-element" style="animation-delay: 0.2s">
+                    <img src="https://picsum.photos/id/60/600/800" alt="往届电子消费博览会现场照片，展示各类电子产品和热闹的参观人群" class="w-full h-auto rounded-lg shadow-xl">
+                    <div class="absolute -bottom-6 -left-6 bg-secondary text-white p-4 rounded-lg shadow-lg hidden md:block">
+                        <div class="text-3xl font-bold">21届</div>
+                        <div class="text-sm">成功举办历史</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 往届数据可视化 -->
+            <div class="mt-16 bg-light p-6 rounded-xl shadow-md reveal-element" style="animation-delay: 0.3s">
+                <h3 class="text-2xl font-bold mb-6 text-center">往届展会数据</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <div class="mb-4 flex justify-between items-center">
+                            <h4 class="font-medium">展会规模增长趋势</h4>
+                            <div class="flex space-x-2">
+                                <button class="data-toggle-btn active px-3 py-1 text-sm rounded bg-primary text-white" id="growthChartBtn">增长趋势</button>
+                                <button class="data-toggle-btn px-3 py-1 text-sm rounded bg-gray-200 text-gray-600" id="ratioChartBtn">占比分析</button>
+                            </div>
+                        </div>
+                        <div class="h-64 relative">
+                            <canvas id="growthChart"></canvas>
+                            <div class="data-loading hidden">
+                                <i class="fa fa-spinner fa-spin mr-2"></i> 加载中...
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-medium mb-4">观众来源分布</h4>
+                        <div class="h-64">
+                            <canvas id="audienceChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 关键数据指标 -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+                    <div class="bg-primary/5 p-4 rounded-lg text-center">
+                        <div class="text-3xl font-bold text-primary mb-1">1,200+</div>
+                        <div class="text-sm text-gray-600">历届参展企业</div>
+                    </div>
+                    <div class="bg-secondary/5 p-4 rounded-lg text-center">
+                        <div class="text-3xl font-bold text-secondary mb-1">¥650亿+</div>
+                        <div class="text-sm text-gray-600">累计成交额</div>
+                    </div>
+                    <div class="bg-green-500/5 p-4 rounded-lg text-center">
+                        <div class="text-3xl font-bold text-green-500 mb-1">180万+</div>
+                        <div class="text-sm text-gray-600">累计观众人次</div>
+                    </div>
+                    <div class="bg-purple-500/5 p-4 rounded-lg text-center">
+                        <div class="text-3xl font-bold text-purple-500 mb-1">25+</div>
+                        <div class="text-sm text-gray-600">参展国家和地区</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 展区规划 -->
+    <section id="exhibition" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">展区规划</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">六大主题展区，勾勒数智未来，全面展示消费电子前沿技术与产品</p>
+            </div>
+
+            <!-- 展区滑动区域 -->
+            <div class="exhibition-slider relative">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 展区1 -->
+                    <div class="exhibitor-card reveal-element" style="animation-delay: 0.1s">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://picsum.photos/id/96/400/300" alt="智慧家庭展区展示各类智能家电和家居控制系统" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 flex items-center">
+                                <i class="fa fa-home text-primary mr-2"></i>智慧家庭展区
+                            </h3>
+                            <p class="text-gray-600 text-sm">汇聚智能家电、厨房电器、影音设备、智慧教育产品等，海尔、澳柯玛等知名品牌将展示如何让家"活"起来</p>
+                        </div>
+                    </div>
+
+                    <!-- 展区2 -->
+                    <div class="exhibitor-card reveal-element" style="animation-delay: 0.2s">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://picsum.photos/id/160/400/300" alt="国际品牌展区展示全球知名电子品牌产品" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 flex items-center">
+                                <i class="fa fa-globe text-primary mr-2"></i>国际品牌展区
+                            </h3>
+                            <p class="text-gray-600 text-sm">海信的超大屏视界、松下的健康居住方案、索尼的数码影音技术、佳能的影像革命等全球领先技术</p>
+                        </div>
+                    </div>
+
+                    <!-- 展区3 -->
+                    <div class="exhibitor-card reveal-element" style="animation-delay: 0.3s">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://picsum.photos/id/119/400/300" alt="智联融通展区展示5G-A、AI大模型等前沿技术" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 flex items-center">
+                                <i class="fa fa-wifi text-primary mr-2"></i>智联融通展区
+                            </h3>
+                            <p class="text-gray-600 text-sm">聚焦5G-A加速普及、AI大模型落地生根、6G神秘面纱初揭，体验算力网络如何重塑世界</p>
+                        </div>
+                    </div>
+
+                    <!-- 展区4 -->
+                    <div class="exhibitor-card reveal-element" style="animation-delay: 0.4s">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://picsum.photos/id/175/400/300" alt="绿色智行展区展示智能网联技术和低空飞行器" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 flex items-center">
+                                <i class="fa fa-car text-primary mr-2"></i>绿色智行展区
+                            </h3>
+                            <p class="text-gray-600 text-sm">智能网联技术、低空飞行器(无人机、eVTOL)以及智慧交通新业态，沃尔沃、腾势、小鹏汽车等新能源汽车品牌将亮相</p>
+                        </div>
+                    </div>
+
+                    <!-- 展区5 -->
+                    <div class="exhibitor-card reveal-element" style="animation-delay: 0.5s">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://picsum.photos/id/111/400/300" alt="智慧未来展区展示创新科技产品" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 flex items-center">
+                                <i class="fa fa-rocket text-primary mr-2"></i>智慧未来展区
+                            </h3>
+                            <p class="text-gray-600 text-sm">适合音乐发烧友"声"临其境的体验区，展示未来科技与生活方式的深度融合</p>
+                        </div>
+                    </div>
+
+                    <!-- 展区6 -->
+                    <div class="exhibitor-card reveal-element" style="animation-delay: 0.6s">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://picsum.photos/id/180/400/300" alt="电子促消费展区展示各类促销活动和直播带货" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 flex items-center">
+                                <i class="fa fa-shopping-cart text-primary mr-2"></i>电子促消费展区
+                            </h3>
+                            <p class="text-gray-600 text-sm">夏普、米技、欧派等品牌现场直播带货，提供丰富的消费体验和优惠活动</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 同期活动 -->
+    <section id="activities" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">同期活动</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">丰富的行业论坛、技术研讨和互动体验活动，打造全方位的展会体验</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 活动1 -->
+                <div class="bg-light rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 group reveal-element" style="animation-delay: 0.1s">
+                    <div class="relative h-48">
+                        <img src="https://picsum.photos/id/1070/600/400" alt="全球消费电子领袖峰会现场" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-sm font-medium px-3 py-1 rounded-full">
+                            开幕盛典
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">全球消费电子领袖峰会</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            汇聚行业领袖与专家学者，共同探讨全球电子消费产业发展趋势与未来机遇。
+                        </p>
+                        <div class="flex items-center text-gray-500 text-sm">
+                            <i class="fa fa-calendar-o mr-2"></i> 2025.9.19 09:00-12:00
+                            <i class="fa fa-map-marker ml-4 mr-2"></i> 主论坛 hall
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 活动2 -->
+                <div class="bg-light rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 group reveal-element" style="animation-delay: 0.2s">
+                    <div class="relative h-48">
+                        <img src="https://picsum.photos/id/160/600/400" alt="AI与物联网创新应用论坛" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-secondary text-white text-sm font-medium px-3 py-1 rounded-full">
+                            技术论坛
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">AI与物联网创新应用论坛</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            聚焦人工智能与物联网技术融合应用，分享前沿技术成果与实践案例。
+                        </p>
+                        <div class="flex items-center text-gray-500 text-sm">
+                            <i class="fa fa-calendar-o mr-2"></i> 2025.9.20 14:00-17:00
+                            <i class="fa fa-map-marker ml-4 mr-2"></i> 论坛A厅
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 活动3 -->
+                <div class="bg-light rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 group reveal-element" style="animation-delay: 0.3s">
+                    <div class="relative h-48">
+                        <img src="https://picsum.photos/id/201/600/400" alt="消费电子新品发布会" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white text-sm font-medium px-3 py-1 rounded-full">
+                            产品发布
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">2025消费电子新品发布会</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            全球知名品牌集中发布年度旗舰产品，抢先体验下一代消费电子创新成果。
+                        </p>
+                        <div class="flex items-center text-gray-500 text-sm">
+                            <i class="fa fa-calendar-o mr-2"></i> 2025.9.21 10:00-16:00
+                            <i class="fa fa-map-marker ml-4 mr-2"></i> 发布中心
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
+                    查看全部活动安排 <i class="fa fa-angle-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 参展商名录 -->
+    <section id="exhibitors" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">参展商名录</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">汇聚全球消费电子行业领军企业，展示前沿技术与创新产品</p>
+            </div>
+
+            <!-- 横向滚动参展商商标区域 -->
+            <div class="relative">
+                <!-- 左侧滚动按钮 -->
+                <button id="scroll-left" class="absolute left-0 top-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-md z-10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                    <i class="fa fa-angle-left text-xl"></i>
+                </button>
+
+                <!-- 右侧滚动按钮 -->
+                <button id="scroll-right" class="absolute right-0 top-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-md z-10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                    <i class="fa fa-angle-right text-xl"></i>
+                </button>
+
+                <!-- 滚动容器 -->
+                <div id="exhibitors-scroll" class="flex overflow-x-auto pb-4 -mx-4 px-4 hide-scrollbar snap-x">
+                    <!-- 参展商商标 -->
+                    <div class="flex space-x-6 snap-start">
+                        <!-- 国内企业 -->
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/haier/200/200" alt="海尔智家" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">海尔智家</p>
+                                <p class="text-xs text-gray-500">青岛</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/hisense/200/200" alt="海信集团" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">海信集团</p>
+                                <p class="text-xs text-gray-500">青岛</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/huawei/200/200" alt="华为" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">华为</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/gree/200/200" alt="格力电器" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">格力电器</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/asus/200/200" alt="华硕" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">华硕</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/zhuimi/200/200" alt="追觅科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">追觅科技</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/yushu/200/200" alt="宇树科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">宇树科技</p>
+                                <p class="text-xs text-gray-500">杭州</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/qiangnao/200/200" alt="强脑科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">强脑科技</p>
+                                <p class="text-xs text-gray-500">杭州</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/qunhe/200/200" alt="群核科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">群核科技</p>
+                                <p class="text-xs text-gray-500">杭州</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/lingban/200/200" alt="灵伴科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">灵伴科技</p>
+                                <p class="text-xs text-gray-500">杭州</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/yunshenchu/200/200" alt="云深处科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">云深处科技</p>
+                                <p class="text-xs text-gray-500">杭州</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/dapengvr/200/200" alt="大朋VR" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">大朋VR</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/baidu/200/200" alt="百度" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">百度</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/daxiang/200/200" alt="大象科技" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">大象科技</p>
+                            </div>
+                        </div>
+                        
+                        <!-- 国际企业 -->
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/tesla/200/200" alt="特斯拉" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">特斯拉</p>
+                                <p class="text-xs text-gray-500">美国</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/sony/200/200" alt="索尼" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">索尼</p>
+                                <p class="text-xs text-gray-500">日本</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/toshiba/200/200" alt="东芝" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">东芝</p>
+                                <p class="text-xs text-gray-500">日本</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/exao/200/200" alt="爱克斯奥" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">爱克斯奥</p>
+                                <p class="text-xs text-gray-500">英国</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/hansgrohe/200/200" alt="汉斯希尔" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">汉斯希尔</p>
+                                <p class="text-xs text-gray-500">德国</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/yuefan/200/200" alt="越凡医疗" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">越凡医疗</p>
+                                <p class="text-xs text-gray-500">加拿大</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/konica/200/200" alt="柯尼卡·美能达" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">柯尼卡·美能达</p>
+                                <p class="text-xs text-gray-500">日本</p>
+                            </div>
+                        </div>
+                        <div class="exhibitor-logo snap-start w-32 h-32 md:w-40 md:h-40 bg-white rounded-lg shadow-sm flex items-center justify-center p-4 hover:shadow-md transition-all duration-300">
+                            <div class="text-center">
+                                <img src="https://picsum.photos/seed/dnbya/200/200" alt="德恩伯亚株式会社" class="max-w-full max-h-24 object-contain grayscale hover:grayscale-0 transition-all duration-300 mx-auto">
+                                <p class="mt-2 text-sm font-medium">德恩伯亚株式会社</p>
+                                <p class="text-xs text-gray-500">日本</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 参展商分类标签 -->
+            <div class="mt-12 flex flex-wrap justify-center gap-3 reveal-element">
+                <button class="px-5 py-2 bg-primary text-white rounded-full text-sm hover:bg-primary/90 transition-colors">全部参展商</button>
+                <button class="px-5 py-2 bg-white text-gray-600 rounded-full text-sm hover:bg-gray-100 transition-colors">智慧家庭</button>
+                <button class="px-5 py-2 bg-white text-gray-600 rounded-full text-sm hover:bg-gray-100 transition-colors">智能终端</button>
+                <button class="px-5 py-2 bg-white text-gray-600 rounded-full text-sm hover:bg-gray-100 transition-colors">AR/VR</button>
+                <button class="px-5 py-2 bg-white text-gray-600 rounded-full text-sm hover:bg-gray-100 transition-colors">可穿戴设备</button>
+                <button class="px-5 py-2 bg-white text-gray-600 rounded-full text-sm hover:bg-gray-100 transition-colors">智能家居</button>
+                <button class="px-5 py-2 bg-white text-gray-600 rounded-full text-sm hover:bg-gray-100 transition-colors">AI与大数据</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 战略媒体板块 -->
+    <section id="media" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">战略媒体</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-3xl mx-auto">全球顶级媒体支持，全方位报道展会盛况</p>
+            </div>
+
+            <!-- 媒体分类展示 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 媒体1 -->
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300 reveal-element" style="animation-delay: 0.1s">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-white rounded-lg shadow-sm flex items-center justify-center mr-4 overflow-hidden">
+                            <img src="https://picsum.photos/seed/media1/100/100" alt="媒体Logo" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">科技前沿</h3>
+                            <p class="text-gray-500 text-sm">全球科技行业权威媒体</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">专注于消费电子领域的深度报道，拥有超过1000万忠实读者。</p>
+                    <div class="flex items-center text-primary text-sm">
+                        <span>合作级别：战略合作伙伴</span>
+                        <i class="fa fa-angle-right ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- 媒体2 -->
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300 reveal-element" style="animation-delay: 0.2s">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-white rounded-lg shadow-sm flex items-center justify-center mr-4 overflow-hidden">
+                            <img src="https://picsum.photos/seed/media2/100/100" alt="媒体Logo" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">数字生活</h3>
+                            <p class="text-gray-500 text-sm">领先的消费科技媒体平台</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">聚焦智能硬件、数字娱乐与未来生活方式，月访问量超过5000万。</p>
+                    <div class="flex items-center text-primary text-sm">
+                        <span>合作级别：官方合作媒体</span>
+                        <i class="fa fa-angle-right ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- 媒体3 -->
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300 reveal-element" style="animation-delay: 0.3s">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-white rounded-lg shadow-sm flex items-center justify-center mr-4 overflow-hidden">
+                            <img src="https://picsum.photos/seed/media3/100/100" alt="媒体Logo" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">电子视界</h3>
+                            <p class="text-gray-500 text-sm">专业电子产业媒体</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">提供权威的产业分析、技术评测和市场洞察，服务超过50万行业专业人士。</p>
+                    <div class="flex items-center text-primary text-sm">
+                        <span>合作级别：指定合作媒体</span>
+                        <i class="fa fa-angle-right ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- 媒体4 -->
+                <div class="bg-light rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300 reveal-element" style="animation-delay: 0.4s">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-white rounded-lg shadow-sm flex items-center justify-center mr-4 overflow-hidden">
+                            <img src="https://picsum.photos/seed/media4/100/100" alt="媒体Logo" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">未来科技</h3>
+                            <p class="text-gray-500 text-sm">前沿科技趋势媒体</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">探索AI、区块链、元宇宙等前沿技术如何改变世界，拥有超过2000万社交媒体粉丝。</p>
+                    <div class="flex items-center text-primary text-sm">
+                        <span>合作级别：特约合作媒体</span>
+                        <i class="fa fa-angle-right ml-2"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
+                    查看全部媒体合作伙伴 <i class="fa fa-angle-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作伙伴板块 -->
+    <section id="partners" class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">合作伙伴</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-300 max-w-3xl mx-auto">携手全球顶尖企业，共创消费电子产业新未来</p>
+            </div>
+
+            <!-- 钻石合作伙伴 -->
+            <div class="mb-16">
+                <h3 class="text-xl font-bold mb-6 text-center">钻石合作伙伴</h3>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <div class="partner-logo w-36 h-20 md:w-48 md:h-24 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.1s">
+                        <img src="https://picsum.photos/seed/partner1/200/100" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-36 h-20 md:w-48 md:h-24 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.2s">
+                        <img src="https://picsum.photos/seed/partner2/200/100" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-36 h-20 md:w-48 md:h-24 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.3s">
+                        <img src="https://picsum.photos/seed/partner3/200/100" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 金牌合作伙伴 -->
+            <div class="mb-16">
+                <h3 class="text-xl font-bold mb-6 text-center">金牌合作伙伴</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="partner-logo w-full h-16 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.1s">
+                        <img src="https://picsum.photos/seed/partner4/150/80" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-16 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.2s">
+                        <img src="https://picsum.photos/seed/partner5/150/80" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-16 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.3s">
+                        <img src="https://picsum.photos/seed/partner6/150/80" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-16 bg-white/10 rounded-lg flex items-center justify-center p-4 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.4s">
+                        <img src="https://picsum.photos/seed/partner7/150/80" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 合作机构 -->
+            <div>
+                <h3 class="text-xl font-bold mb-6 text-center">合作机构</h3>
+                <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+                    <div class="partner-logo w-full h-12 bg-white/10 rounded-lg flex items-center justify-center p-3 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.1s">
+                        <img src="https://picsum.photos/seed/partner8/120/60" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-12 bg-white/10 rounded-lg flex items-center justify-center p-3 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.15s">
+                        <img src="https://picsum.photos/seed/partner9/120/60" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-12 bg-white/10 rounded-lg flex items-center justify-center p-3 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.2s">
+                        <img src="https://picsum.photos/seed/partner10/120/60" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-12 bg-white/10 rounded-lg flex items-center justify-center p-3 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.25s">
+                        <img src="https://picsum.photos/seed/partner11/120/60" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-12 bg-white/10 rounded-lg flex items-center justify-center p-3 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.3s">
+                        <img src="https://picsum.photos/seed/partner12/120/60" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                    <div class="partner-logo w-full h-12 bg-white/10 rounded-lg flex items-center justify-center p-3 hover:bg-white/20 transition-all duration-300 reveal-element" style="animation-delay: 0.35s">
+                        <img src="https://picsum.photos/seed/partner13/120/60" alt="合作伙伴Logo" class="max-w-full max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 reveal-element">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">联系我们</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+                <p class="text-gray-300 max-w-3xl mx-auto">预订展位、咨询展会详情或合作事宜，请通过以下方式联系我们</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="reveal-element" style="animation-delay: 0.1s">
+                    <h3 class="text-2xl font-bold mb-6">预订展位</h3>
+                    <form class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1">公司名称</label>
+                                <input type="text" class="w-full px-4 py-2 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white" placeholder="请输入公司名称">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1">联系人</label>
+                                <input type="text" class="w-full px-4 py-2 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white" placeholder="请输入联系人姓名">
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1">联系电话</label>
+                                <input type="tel" class="w-full px-4 py-2 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white" placeholder="请输入联系电话">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-1">电子邮箱</label>
+                                <input type="email" class="w-full px-4 py-2 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white" placeholder="请输入电子邮箱">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-1">感兴趣的展区</label>
+                            <select class="w-full px-4 py-2 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white">
+                                <option value="">请选择展区</option>
+                                <option value="smart-home">智慧家庭展区</option>
+                        <option value="international-brands">国际品牌展区</option>
+                        <option value="smart-connection">智联融通展区</option>
+                        <option value="green-mobility">绿色智行展区</option>
+                        <option value="smart-future">智慧未来展区</option>
+                        <option value="e-commerce">电子促消费展区</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-1">留言</label>
+                            <textarea rows="4" class="w-full px-4 py-2 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-white" placeholder="请输入您的需求或疑问"></textarea>
+                        </div>
+                        <button type="submit" class="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-8 rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl w-full md:w-auto">
+                            提交预订申请
+                        </button>
+                    </form>
+                </div>
+                <div class="reveal-element" style="animation-delay: 0.2s">
+                    <h3 class="text-2xl font-bold mb-6">联系方式</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
+                                <i class="fa fa-map-marker text-secondary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">展会地址</h4>
+                                <p class="text-gray-300">山东省青岛市城阳区火炬路326号 青岛国际会展中心（红岛馆）</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
+                                <i class="fa fa-phone text-secondary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">联系电话</h4>
+                                <p class="text-gray-300">021-8888-7777</p>
+                                <p class="text-gray-300">021-8888-6666</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
+                                <i class="fa fa-envelope-o text-secondary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">电子邮箱</h4>
+                                <p class="text-gray-300">exhibition@cecef2025.com</p>
+                                <p class="text-gray-300">info@cecef2025.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
+                                <i class="fa fa-clock-o text-secondary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium mb-1">展会时间</h4>
+                                <p class="text-gray-300">2025年9月19日 - 21日</p>
+                                <p class="text-gray-300">每日 09:00 - 17:00（最后一天16:00闭馆）</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10">
+                        <h4 class="text-lg font-medium mb-4">关注我们</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa fa-weixin text-white"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa fa-weibo text-white"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa fa-linkedin text-white"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                                <i class="fa fa-youtube-play text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-8 bg-dark border-t border-white/10 text-gray-400 text-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p>© 2025 中国国际消费电子博览会. 保留所有权利.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-white transition-colors">隐私政策</a>
+                    <a href="#" class="hover:text-white transition-colors">参展指南</a>
+                    <a href="#" class="hover:text-white transition-colors">观众预登记</a>
+                    <a href="#" class="hover:text-white transition-colors">媒体合作</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 移动端返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white shadow-lg z-40 transform translate-y-20 opacity-0 transition-all duration-300">
+        <i class="fa fa-chevron-up"></i>
+    </button>
+
+    <!-- H5版交互脚本 -->
+    <script>
+        // 等待页面加载完成
+        document.addEventListener('DOMContentLoaded', function() {
+            // 导航栏滚动效果
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                const backToTopBtn = document.getElementById('back-to-top');
+                
+                // 导航栏样式变化
+                if (window.scrollY > 50) {
+                    navbar.classList.add('bg-dark/90', 'backdrop-blur-md', 'shadow-md');
+                    navbar.classList.remove('bg-transparent');
+                    backToTopBtn.classList.remove('translate-y-20', 'opacity-0');
+                    backToTopBtn.classList.add('translate-y-0', 'opacity-100');
+                } else {
+                    navbar.classList.remove('bg-dark/90', 'backdrop-blur-md', 'shadow-md');
+                    navbar.classList.add('bg-transparent');
+                    backToTopBtn.classList.add('translate-y-20', 'opacity-0');
+                    backToTopBtn.classList.remove('translate-y-0', 'opacity-100');
+                }
+            });
+
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    // 关闭移动端菜单
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                    
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // 移动端菜单切换
+            document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+                const mobileMenu = document.getElementById('mobile-menu');
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 返回顶部功能
+            document.getElementById('back-to-top').addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // 初始化展会规模增长趋势图
+            const growthCtx = document.getElementById('growthChart').getContext('2d');
+            const growthChart = new Chart(growthCtx, {
+                type: 'line',
+                data: {
+                    labels: ['2019', '2020', '2021', '2022', '2023', '2024'],
+                    datasets: [
+                        {
+                            label: '参展企业数量',
+                            data: [850, 920, 980, 1050, 1120, 1200],
+                            borderColor: '#3b82f6',
+                            backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                            tension: 0.4,
+                            fill: true
+                        },
+                        {
+                            label: '成交额(亿元)',
+                            data: [480, 520, 550, 580, 620, 650],
+                            borderColor: '#f59e0b',
+                            backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                            tension: 0.4,
+                            fill: true
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            labels: {
+                                color: '#333',
+                                font: {
+                                    family: 'Inter, sans-serif'
+                                }
+                            }
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false,
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#fff',
+                            bodyColor: '#fff',
+                            padding: 12,
+                            displayColors: true
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            },
+                            ticks: {
+                                color: '#666',
+                                font: {
+                                    family: 'Inter, sans-serif'
+                                }
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            },
+                            ticks: {
+                                color: '#666',
+                                font: {
+                                    family: 'Inter, sans-serif'
+                                }
+                            }
+                        }
+                    },
+                    interaction: {
+                        mode: 'nearest',
+                        axis: 'x',
+                        intersect: false
+                    },
+                    animations: {
+                        tension: {
+                            duration: 1000,
+                            easing: 'linear'
+                        }
+                    }
+                }
+            });
+
+            // 初始化观众来源分布图
+            const audienceCtx = document.getElementById('audienceChart').getContext('2d');
+            const audienceChart = new Chart(audienceCtx, {
+                type: 'pie',
+                data: {
+                    labels: ['制造商/供应商', '经销商/代理商', '零售商', '电商平台', '科研机构', '其他'],
+                    datasets: [
+                        {
+                            data: [35, 25, 18, 12, 7, 3],
+                            backgroundColor: [
+                                '#3b82f6',
+                                '#10b981',
+                                '#f59e0b',
+                                '#ef4444',
+                                '#8b5cf6',
+                                '#6b7280'
+                            ],
+                            borderWidth: 0
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                color: '#333',
+                                font: {
+                                    family: 'Inter, sans-serif'
+                                },
+                                padding: 20
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#fff',
+                            bodyColor: '#fff',
+                            padding: 12,
+                            callbacks: {
+                                label: function(context) {
+                                    return context.label + ': ' + context.parsed + '%';
+                                }
+                            }
+                        }
+                    },
+                    cutout: '60%',
+                    animations: {
+                        animateScale: true,
+                        animateRotate: true
+                    }
+                }
+            });
+
+            // 数据切换按钮交互
+            const dataButtons = document.querySelectorAll('.data-toggle-btn');
+            dataButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // 移除所有按钮的活动状态
+                    dataButtons.forEach(btn => btn.classList.remove('active', 'bg-primary', 'text-white'));
+                    dataButtons.forEach(btn => btn.classList.add('bg-gray-200', 'text-gray-600'));
+                    
+                    // 添加当前按钮的活动状态
+                    this.classList.add('active', 'bg-primary', 'text-white');
+                    this.classList.remove('bg-gray-200', 'text-gray-600');
+
+                    // 根据按钮ID切换图表数据
+                    const dataType = this.id;
+                    console.log('切换到数据类型:', dataType);
+                    
+                    // 显示加载动画
+                    const loadingElement = document.querySelector('.data-loading');
+                    loadingElement.classList.remove('hidden');
+                    
+                    // 模拟数据加载延迟
+                    setTimeout(() => {
+                        loadingElement.classList.add('hidden');
+                        
+                        // 如果是占比分析按钮，切换图表类型
+                        if (dataType === 'ratioChartBtn') {
+                            growthChart.config.type = 'bar';
+                            // 更新数据
+                            growthChart.data.datasets[0].label = '企业增长率(%)';
+                            growthChart.data.datasets[0].data = [8, 8.2, 6.5, 7.1, 6.7, 7.1];
+                            growthChart.data.datasets[0].borderColor = '#3b82f6';
+                            growthChart.data.datasets[0].backgroundColor = '#3b82f6';
+                            growthChart.data.datasets[0].fill = false;
+                            
+                            // 移除第二个数据集
+                            if (growthChart.data.datasets.length > 1) {
+                                growthChart.data.datasets.pop();
+                            }
+                        } else if (dataType === 'growthChartBtn') {
+                            // 如果是增长趋势按钮，恢复原始图表
+                            growthChart.config.type = 'line';
+                            growthChart.data.datasets[0].label = '参展企业数量';
+                            growthChart.data.datasets[0].data = [850, 920, 980, 1050, 1120, 1200];
+                            growthChart.data.datasets[0].borderColor = '#3b82f6';
+                            growthChart.data.datasets[0].backgroundColor = 'rgba(59, 130, 246, 0.1)';
+                            growthChart.data.datasets[0].fill = true;
+                            
+                            // 添加第二个数据集
+                            if (growthChart.data.datasets.length < 2) {
+                                growthChart.data.datasets.push({
+                                    label: '成交额(亿元)',
+                                    data: [480, 520, 550, 580, 620, 650],
+                                    borderColor: '#f59e0b',
+                                    backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                                    tension: 0.4,
+                                    fill: true
+                                });
+                            }
+                        }
+                        
+                        // 更新图表
+                        growthChart.update();
+                    }, 800);
+                });
+            });
+
+            // 政策详情按钮交互
+            const policyButtons = document.querySelectorAll('.policy-detail-btn');
+            policyButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // 获取政策标题
+                    const policyTitle = this.closest('.bg-white\/5').querySelector('h3').textContent;
+                    
+                    // 创建模态框元素
+                    const modal = document.createElement('div');
+                    modal.className = 'fixed inset-0 bg-black/70 flex items-center justify-center z-50';
+                    modal.innerHTML = `
+                        <div class="bg-dark text-white rounded-xl p-6 max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-xl font-bold">${policyTitle}</h3>
+                                <button class="text-white/70 hover:text-white text-2xl" id="close-modal">
+                                    <i class="fa fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="text-gray-300 space-y-4">
+                                <p>为促进我省电子消费产业发展，支持企业参加2025中国国际消费电子博览会，特制定本政策措施。</p>
+                                <p>一、补贴对象：在我省注册并正常经营的电子信息相关企业。</p>
+                                <p>二、补贴标准：根据展位面积和位置，给予50%-80%的补贴支持。</p>
+                                <p>三、申请流程：参展企业需在展会结束后30个工作日内提交申请材料。</p>
+                                <p>四、其他说明：本政策由山东省商务厅负责解释，自发布之日起施行。</p>
+                            </div>
+                        </div>
+                    `;
+                    
+                    // 添加到body
+                    document.body.appendChild(modal);
+                    
+                    // 关闭模态框
+                    document.getElementById('close-modal').addEventListener('click', function() {
+                        document.body.removeChild(modal);
+                    });
+                    
+                    // 点击模态框外部关闭
+                    modal.addEventListener('click', function(e) {
+                        if (e.target === modal) {
+                            document.body.removeChild(modal);
+                        }
+                    });
+                });
+            });
+
+            // 参展商横向滚动功能
+            const scrollContainer = document.getElementById('exhibitors-scroll');
+            const scrollLeftBtn = document.getElementById('scroll-left');
+            const scrollRightBtn = document.getElementById('scroll-right');
+            const scrollAmount = 300; // 每次滚动的距离
+
+            // 左滚动功能
+            if (scrollLeftBtn && scrollRightBtn) {
+                scrollLeftBtn.addEventListener('click', function() {
+                    scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+                });
+
+                // 右滚动功能
+                scrollRightBtn.addEventListener('click', function() {
+                    scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+                });
+
+                // 触摸设备的滑动功能
+                let touchStartX = 0;
+                let touchEndX = 0;
+
+                scrollContainer.addEventListener('touchstart', function(e) {
+                    touchStartX = e.changedTouches[0].screenX;
+                });
+
+                scrollContainer.addEventListener('touchend', function(e) {
+                    touchEndX = e.changedTouches[0].screenX;
+                    handleSwipe();
+                });
+
+                function handleSwipe() {
+                    const swipeThreshold = 50;
+                    if (touchEndX < touchStartX - swipeThreshold) {
+                        // 向左滑动
+                        scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+                    } else if (touchEndX > touchStartX + swipeThreshold) {
+                        // 向右滑动
+                        scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+                    }
+                }
+
+                // 隐藏/显示滚动按钮
+                function updateScrollButtonsVisibility() {
+                    if (scrollContainer.scrollLeft === 0) {
+                        scrollLeftBtn.classList.add('opacity-0');
+                        scrollLeftBtn.classList.remove('opacity-100');
+                    } else {
+                        scrollLeftBtn.classList.add('opacity-100');
+                        scrollLeftBtn.classList.remove('opacity-0');
+                    }
+
+                    if (scrollContainer.scrollLeft + scrollContainer.clientWidth >= scrollContainer.scrollWidth - 10) {
+                        scrollRightBtn.classList.add('opacity-0');
+                        scrollRightBtn.classList.remove('opacity-100');
+                    } else {
+                        scrollRightBtn.classList.add('opacity-100');
+                        scrollRightBtn.classList.remove('opacity-0');
+                    }
+                }
+
+                // 初始化按钮状态
+                updateScrollButtonsVisibility();
+
+                // 监听滚动事件更新按钮状态
+                scrollContainer.addEventListener('scroll', updateScrollButtonsVisibility);
+
+                // 为参展商分类标签添加点击切换效果
+                const categoryButtons = document.querySelectorAll('#exhibitors .flex-wrap button');
+                categoryButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        // 移除所有按钮的选中状态
+                        categoryButtons.forEach(btn => {
+                            btn.classList.remove('bg-primary', 'text-white');
+                            btn.classList.add('bg-white', 'text-gray-600');
+                        });
+                        // 添加当前按钮的选中状态
+                        this.classList.remove('bg-white', 'text-gray-600');
+                        this.classList.add('bg-primary', 'text-white');
+                    });
+                });
+            }
+
+            // 添加滚动动画
+            const revealElements = document.querySelectorAll('.reveal-element');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('slide-in');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            revealElements.forEach(element => {
+                revealObserver.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
